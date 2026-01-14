@@ -18,3 +18,9 @@ models:
 seeds:
   fintech_dbt:
     +schema: main_fintech_ltv  # matches source schema
+
+models:
+  fintech_dbt:
+    marts:
+      mart_ltv_summary:
+        description: "Aggregated LTV metrics by customer segment. See analysis/business_insights.md for insights and recommendations."

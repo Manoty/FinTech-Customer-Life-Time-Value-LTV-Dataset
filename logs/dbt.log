@@ -11807,3 +11807,223 @@ alter table "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp" rename to "mart_ltv
 [0m20:49:27.503407 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BD7C6FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BDAE8CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BDAE91D0>]}
 [0m20:49:27.504237 [debug] [MainThread]: Flushing usage events
 [0m20:49:30.558820 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:59:31.638037 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D0CFD010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D17ACA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D1E2FED0>]}
+
+
+============================== 21:59:31.653593 | 977a3cb0-82e1-449b-879e-c632685e80ba ==============================
+[0m21:59:31.653593 [info ] [MainThread]: Running with dbt=1.11.2
+[0m21:59:31.655847 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt docs generate', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m21:59:32.083810 [warn ] [MainThread]: [[33mWARNING[0m][DuplicateYAMLKeysDeprecation]: Deprecated functionality
+Duplicate key 'models' in "<unicode string>", line 22, column 1 in file
+`C:\kev\fintechLTV data\fintech_dbt\dbt_project.yml`
+[0m21:59:32.085579 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D1E569E0>]}
+[0m21:59:32.374861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D31A4160>]}
+[0m21:59:32.497203 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D1DB6D50>]}
+[0m21:59:32.504316 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m21:59:33.017068 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m21:59:33.746108 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m21:59:33.747493 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D3325400>]}
+[0m21:59:37.227835 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D36D0D70>]}
+[0m21:59:37.348903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D35AEA90>]}
+[0m21:59:37.349800 [info ] [MainThread]: Found 3 models, 1 seed, 1 source, 472 macros
+[0m21:59:37.350918 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D3621B50>]}
+[0m21:59:37.354799 [info ] [MainThread]: 
+[0m21:59:37.355772 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:59:37.356876 [info ] [MainThread]: 
+[0m21:59:37.358510 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m21:59:37.371453 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main'
+[0m21:59:37.588022 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m21:59:37.589133 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m21:59:37.590099 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:59:37.653015 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m21:59:37.653728 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m21:59:37.654415 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m21:59:37.739826 [debug] [ThreadPool]: SQL status: OK in 0.085 seconds
+[0m21:59:37.743848 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m21:59:37.747444 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m21:59:37.748092 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m21:59:37.749057 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main, now list_fintech_ltv_main_main_fintech_ltv)
+[0m21:59:37.755466 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m21:59:37.756596 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m21:59:37.757593 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:59:37.759260 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m21:59:37.759992 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m21:59:37.760883 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m21:59:37.770124 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m21:59:37.772823 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m21:59:37.773981 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m21:59:37.774720 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m21:59:37.776970 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '977a3cb0-82e1-449b-879e-c632685e80ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D3A80AA0>]}
+[0m21:59:37.786450 [debug] [Thread-1 (]: Began running node model.fintech_dbt.stg_customers
+[0m21:59:37.787800 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.stg_customers'
+[0m21:59:37.788693 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.stg_customers
+[0m21:59:37.803714 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.stg_customers"
+[0m21:59:37.806043 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.stg_customers
+[0m21:59:37.807973 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.stg_customers
+[0m21:59:37.808926 [debug] [Thread-1 (]: Began running node seed.fintech_dbt.digital_wallet_ltv_dataset
+[0m21:59:37.809999 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.fintech_dbt.stg_customers, now seed.fintech_dbt.digital_wallet_ltv_dataset)
+[0m21:59:37.811122 [debug] [Thread-1 (]: Began compiling node seed.fintech_dbt.digital_wallet_ltv_dataset
+[0m21:59:37.816173 [debug] [Thread-1 (]: Began executing node seed.fintech_dbt.digital_wallet_ltv_dataset
+[0m21:59:37.818047 [debug] [Thread-1 (]: Finished running node seed.fintech_dbt.digital_wallet_ltv_dataset
+[0m21:59:37.819177 [debug] [Thread-1 (]: Began running node model.fintech_dbt.int_customer_metrics
+[0m21:59:37.820422 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.fintech_dbt.digital_wallet_ltv_dataset, now model.fintech_dbt.int_customer_metrics)
+[0m21:59:37.821542 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.int_customer_metrics
+[0m21:59:37.826892 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.int_customer_metrics"
+[0m21:59:37.828920 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.int_customer_metrics
+[0m21:59:37.830935 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.int_customer_metrics
+[0m21:59:37.832537 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m21:59:37.833726 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.fintech_dbt.int_customer_metrics, now model.fintech_dbt.mart_ltv_summary)
+[0m21:59:37.834898 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m21:59:37.842861 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m21:59:37.844391 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m21:59:37.846268 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m21:59:37.848268 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:59:37.849111 [debug] [MainThread]: Connection 'list_fintech_ltv_main_main_fintech_ltv' was properly closed.
+[0m21:59:37.849563 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m21:59:37.851935 [debug] [MainThread]: Command end result
+[0m21:59:37.990580 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m21:59:37.996512 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m21:59:38.011967 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m21:59:39.226756 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m21:59:39.228171 [info ] [MainThread]: Building catalog
+[0m21:59:39.278964 [debug] [ThreadPool]: Acquiring new duckdb connection 'fintech_ltv.information_schema'
+[0m21:59:39.297198 [debug] [ThreadPool]: Using duckdb connection "fintech_ltv.information_schema"
+[0m21:59:39.298215 [debug] [ThreadPool]: On fintech_ltv.information_schema: BEGIN
+[0m21:59:39.299130 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:59:39.303578 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m21:59:39.304746 [debug] [ThreadPool]: Using duckdb connection "fintech_ltv.information_schema"
+[0m21:59:39.306003 [debug] [ThreadPool]: On fintech_ltv.information_schema: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "fintech_ltv.information_schema"} */
+with relations AS (
+      select
+        t.table_name
+        , t.database_name
+        , t.schema_name
+        , 'BASE TABLE' as table_type
+        , t.comment as table_comment
+      from duckdb_tables() t
+      WHERE t.database_name = 'fintech_ltv'
+      UNION ALL
+      SELECT v.view_name as table_name
+      , v.database_name
+      , v.schema_name
+      , 'VIEW' as table_type
+      , v.comment as table_comment
+      from duckdb_views() v
+      WHERE v.database_name = 'fintech_ltv'
+    )
+    select
+        'fintech_ltv' as table_database,
+        r.schema_name as table_schema,
+        r.table_name,
+        r.table_type,
+        r.table_comment,
+        c.column_name,
+        c.column_index as column_index,
+        c.data_type as column_type,
+        c.comment as column_comment,
+        NULL as table_owner
+    FROM relations r JOIN duckdb_columns() c ON r.schema_name = c.schema_name AND r.table_name = c.table_name
+    WHERE (upper(r.schema_name) = upper('main') or upper(r.schema_name) = upper('main_main_fintech_ltv'))
+    ORDER BY
+        r.schema_name,
+        r.table_name,
+        c.column_index
+[0m21:59:39.337218 [debug] [ThreadPool]: SQL status: OK in 0.030 seconds
+[0m21:59:39.354311 [debug] [ThreadPool]: On fintech_ltv.information_schema: ROLLBACK
+[0m21:59:39.355991 [debug] [ThreadPool]: Failed to rollback 'fintech_ltv.information_schema'
+[0m21:59:39.356940 [debug] [ThreadPool]: On fintech_ltv.information_schema: Close
+[0m21:59:39.398747 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\kev\fintechLTV data\fintech_dbt\target\catalog.json
+[0m21:59:39.461803 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m21:59:39.466009 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m21:59:39.466871 [info ] [MainThread]: Catalog written to C:\kev\fintechLTV data\fintech_dbt\target\catalog.json
+[0m21:59:39.468551 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- DuplicateYAMLKeysDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m21:59:39.473893 [debug] [MainThread]: Command `dbt docs generate` succeeded at 21:59:39.473591 after 8.10 seconds
+[0m21:59:39.474722 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m21:59:39.475409 [debug] [MainThread]: Connection 'fintech_ltv.information_schema' was properly closed.
+[0m21:59:39.476222 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D3145450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D3C39B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203D36FD1D0>]}
+[0m21:59:39.477080 [debug] [MainThread]: Flushing usage events
+[0m21:59:41.812569 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:00:05.761089 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DBAD1010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DC57CA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DCBFFED0>]}
+
+
+============================== 22:00:05.769319 | 10183f29-f8f1-4a00-9e3b-afe67da8cb93 ==============================
+[0m22:00:05.769319 [info ] [MainThread]: Running with dbt=1.11.2
+[0m22:00:05.770865 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt docs serve', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m22:00:05.978892 [warn ] [MainThread]: [[33mWARNING[0m][DuplicateYAMLKeysDeprecation]: Deprecated functionality
+Duplicate key 'models' in "<unicode string>", line 22, column 1 in file
+`C:\kev\fintechLTV data\fintech_dbt\dbt_project.yml`
+[0m22:00:05.980119 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '10183f29-f8f1-4a00-9e3b-afe67da8cb93', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DCC1E9E0>]}
+[0m22:00:06.189615 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '10183f29-f8f1-4a00-9e3b-afe67da8cb93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DDF11260>]}
+[0m22:00:06.289533 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '10183f29-f8f1-4a00-9e3b-afe67da8cb93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DCB86D50>]}
+[0m22:34:48.073971 [error] [MainThread]: Encountered an error:
+
+[0m22:34:49.409924 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\kev\fintechLTV data\fintech_dbt\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\kev\fintechLTV data\fintech_dbt\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\fintechLTV data\fintech_dbt\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 276, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\fintechLTV data\fintech_dbt\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 321, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\fintechLTV data\fintech_dbt\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 368, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\fintechLTV data\fintech_dbt\dbt-env\Lib\site-packages\dbt\cli\main.py", line 307, in docs_serve
+    results = task.run()
+  File "C:\kev\fintechLTV data\fintech_dbt\dbt-env\Lib\site-packages\dbt\task\docs\serve.py", line 29, in run
+    httpd.serve_forever()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\socketserver.py", line 235, in serve_forever
+    ready = selector.select(poll_interval)
+  File "C:\Program Files\Python313\Lib\selectors.py", line 314, in select
+    r, w, _ = self._select(self._readers, self._writers, [], timeout)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\selectors.py", line 305, in _select
+    r, w, x = select.select(r, w, w, timeout)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+[0m22:34:49.490529 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- DuplicateYAMLKeysDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m22:34:49.575825 [debug] [MainThread]: Command `dbt docs serve` failed at 22:34:49.566400 after 2083.99 seconds
+[0m22:34:49.641030 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DE05B5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DE05B6B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D4DCAFDD30>]}
+[0m22:34:49.685250 [debug] [MainThread]: Flushing usage events
+[0m22:34:51.776773 [debug] [MainThread]: An error was encountered while trying to flush usage events
