@@ -9591,3 +9591,2219 @@ alter table "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp" rename to "mart_ltv
 [0m20:07:49.875592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD1F84F650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD21C608D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD20477D90>]}
 [0m20:07:49.876534 [debug] [MainThread]: Flushing usage events
 [0m20:07:51.683784 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:14:49.972614 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191DFE71010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E091CA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E0F9FED0>]}
+
+
+============================== 20:14:49.979989 | 21fc8a43-eed8-4d1d-b559-def530072182 ==============================
+[0m20:14:49.979989 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:14:49.981360 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select mart_ltv_summary', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m20:14:50.331065 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '21fc8a43-eed8-4d1d-b559-def530072182', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E02DD810>]}
+[0m20:14:50.429503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '21fc8a43-eed8-4d1d-b559-def530072182', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E232C050>]}
+[0m20:14:50.434166 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:14:50.819242 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:14:51.321333 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 2 files changed.
+[0m20:14:51.322158 [debug] [MainThread]: Partial parsing: updated file: fintech_dbt://models\marts\mart_ltv_summary.sql
+[0m20:14:51.322707 [debug] [MainThread]: Partial parsing: updated file: fintech_dbt://models\intermediate\int_customer_metrics.sql
+[0m20:14:51.734632 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '21fc8a43-eed8-4d1d-b559-def530072182', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E205F950>]}
+[0m20:14:51.952069 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:14:51.955878 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:14:52.036626 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '21fc8a43-eed8-4d1d-b559-def530072182', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191DE709310>]}
+[0m20:14:52.038983 [info ] [MainThread]: Found 1 seed, 3 models, 1 source, 472 macros
+[0m20:14:52.041464 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '21fc8a43-eed8-4d1d-b559-def530072182', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E221BBD0>]}
+[0m20:14:52.046754 [info ] [MainThread]: 
+[0m20:14:52.048742 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:14:52.051724 [info ] [MainThread]: 
+[0m20:14:52.054444 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m20:14:52.057636 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv'
+[0m20:14:52.229722 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv"
+[0m20:14:52.230329 [debug] [ThreadPool]: On list_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"fintech_ltv"'
+    
+  
+  
+[0m20:14:52.230836 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:14:52.277128 [debug] [ThreadPool]: SQL status: OK in 0.046 seconds
+[0m20:14:52.279256 [debug] [ThreadPool]: On list_fintech_ltv: Close
+[0m20:14:52.280353 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv, now create_fintech_ltv_main)
+[0m20:14:52.280956 [debug] [ThreadPool]: Creating schema "database: "fintech_ltv"
+schema: "main"
+"
+[0m20:14:52.289605 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:14:52.290090 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='fintech_ltv'
+        and type='sqlite'
+    
+  
+[0m20:14:52.290467 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:14:52.291856 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:14:52.293904 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:14:52.294445 [debug] [ThreadPool]: On create_fintech_ltv_main: BEGIN
+[0m20:14:52.295286 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:14:52.295809 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:14:52.296323 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+    
+        create schema if not exists "fintech_ltv"."main"
+    
+[0m20:14:52.297307 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:14:52.298719 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:14:52.299243 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:14:52.299754 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:14:52.300594 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:14:52.301202 [debug] [ThreadPool]: On create_fintech_ltv_main: Close
+[0m20:14:52.309037 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main'
+[0m20:14:52.316538 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:14:52.317032 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m20:14:52.317428 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:14:52.318291 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:14:52.318861 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:14:52.319446 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:14:52.343433 [debug] [ThreadPool]: SQL status: OK in 0.023 seconds
+[0m20:14:52.345577 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m20:14:52.347080 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m20:14:52.347628 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m20:14:52.348523 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main, now list_fintech_ltv_main_main_fintech_ltv)
+[0m20:14:52.351565 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:14:52.351969 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m20:14:52.352312 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:14:52.353159 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:14:52.353665 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:14:52.354203 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:14:52.359424 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m20:14:52.361473 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m20:14:52.362320 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:14:52.362718 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m20:14:52.364332 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '21fc8a43-eed8-4d1d-b559-def530072182', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E2923450>]}
+[0m20:14:52.364906 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:14:52.365344 [debug] [MainThread]: On master: BEGIN
+[0m20:14:52.365698 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:14:52.366583 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:14:52.367109 [debug] [MainThread]: On master: COMMIT
+[0m20:14:52.367679 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:14:52.368152 [debug] [MainThread]: On master: COMMIT
+[0m20:14:52.369048 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:14:52.369570 [debug] [MainThread]: On master: Close
+[0m20:14:52.376278 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m20:14:52.377164 [info ] [Thread-1 (]: 1 of 1 START sql table model main.mart_ltv_summary ............................. [RUN]
+[0m20:14:52.378604 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.mart_ltv_summary'
+[0m20:14:52.379338 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m20:14:52.392821 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:14:52.394379 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m20:14:52.440515 [debug] [Thread-1 (]: Writing runtime sql for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:14:52.442105 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:14:52.442767 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: BEGIN
+[0m20:14:52.443196 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:14:52.444439 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:14:52.445084 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:14:52.445994 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+    
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC;
+    );
+  
+  
+[0m20:14:52.477384 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+    
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC;
+    );
+  
+  
+[0m20:14:52.478746 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m20:14:52.479969 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: ROLLBACK
+[0m20:14:52.515948 [debug] [Thread-1 (]: Failed to rollback 'model.fintech_dbt.mart_ltv_summary'
+[0m20:14:52.517249 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: Close
+[0m20:14:52.535341 [debug] [Thread-1 (]: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^
+[0m20:14:52.542253 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '21fc8a43-eed8-4d1d-b559-def530072182', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E26171D0>]}
+[0m20:14:52.543788 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model main.mart_ltv_summary .................... [[31mERROR[0m in 0.16s]
+[0m20:14:52.546067 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m20:14:52.547358 [debug] [Thread-4 (]: Marking all children of 'model.fintech_dbt.mart_ltv_summary' to be skipped because of status 'error'.  Reason: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^.
+[0m20:14:52.550299 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:14:52.550928 [debug] [MainThread]: On master: BEGIN
+[0m20:14:52.551471 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:14:52.552593 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:14:52.553201 [debug] [MainThread]: On master: COMMIT
+[0m20:14:52.553755 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:14:52.554275 [debug] [MainThread]: On master: COMMIT
+[0m20:14:52.555218 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:14:52.556009 [debug] [MainThread]: On master: Close
+[0m20:14:52.556895 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:14:52.557571 [debug] [MainThread]: Connection 'create_fintech_ltv_main' was properly closed.
+[0m20:14:52.558232 [debug] [MainThread]: Connection 'list_fintech_ltv_main_main_fintech_ltv' was properly closed.
+[0m20:14:52.558885 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m20:14:52.559618 [info ] [MainThread]: 
+[0m20:14:52.560857 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.51 seconds (0.51s).
+[0m20:14:52.563363 [debug] [MainThread]: Command end result
+[0m20:14:52.631653 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:14:52.635526 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:14:52.646296 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m20:14:52.647165 [info ] [MainThread]: 
+[0m20:14:52.648368 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:14:52.649489 [info ] [MainThread]: 
+[0m20:14:52.650665 [error] [MainThread]: [31mFailure in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)[0m
+[0m20:14:52.651736 [error] [MainThread]:   Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^
+[0m20:14:52.654037 [info ] [MainThread]: 
+[0m20:14:52.655234 [info ] [MainThread]:   compiled code at target\compiled\fintech_dbt\models\marts\mart_ltv_summary.sql
+[0m20:14:52.656319 [info ] [MainThread]: 
+[0m20:14:52.657467 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:14:52.659628 [debug] [MainThread]: Command `dbt run` failed at 20:14:52.659400 after 2.86 seconds
+[0m20:14:52.660354 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E281AFC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E29FEDF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191E29FED50>]}
+[0m20:14:52.661025 [debug] [MainThread]: Flushing usage events
+[0m20:14:54.170162 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:15:12.009892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023188D49010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000231897FCA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023189E7FED0>]}
+
+
+============================== 20:15:12.017467 | 7b887cf0-3be5-453b-a53b-0c24536346a2 ==============================
+[0m20:15:12.017467 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:15:12.018828 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt run --select mart_ltv_summary', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m20:15:12.381460 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7b887cf0-3be5-453b-a53b-0c24536346a2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000231891D1810>]}
+[0m20:15:12.479539 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7b887cf0-3be5-453b-a53b-0c24536346a2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B1DC050>]}
+[0m20:15:12.483872 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:15:12.833302 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:15:13.078437 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:15:13.079310 [debug] [MainThread]: Partial parsing: updated file: fintech_dbt://models\marts\mart_ltv_summary.sql
+[0m20:15:13.502981 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7b887cf0-3be5-453b-a53b-0c24536346a2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318AF3F950>]}
+[0m20:15:13.690903 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:15:13.694747 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:15:13.743433 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7b887cf0-3be5-453b-a53b-0c24536346a2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000231875E9310>]}
+[0m20:15:13.744302 [info ] [MainThread]: Found 1 seed, 3 models, 1 source, 472 macros
+[0m20:15:13.745171 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7b887cf0-3be5-453b-a53b-0c24536346a2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B10BBD0>]}
+[0m20:15:13.747570 [info ] [MainThread]: 
+[0m20:15:13.748572 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:15:13.749405 [info ] [MainThread]: 
+[0m20:15:13.750807 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m20:15:13.752661 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv'
+[0m20:15:13.870663 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv"
+[0m20:15:13.871274 [debug] [ThreadPool]: On list_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"fintech_ltv"'
+    
+  
+  
+[0m20:15:13.871851 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:15:13.898388 [debug] [ThreadPool]: SQL status: OK in 0.026 seconds
+[0m20:15:13.900911 [debug] [ThreadPool]: On list_fintech_ltv: Close
+[0m20:15:13.902072 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv, now create_fintech_ltv_main)
+[0m20:15:13.902656 [debug] [ThreadPool]: Creating schema "database: "fintech_ltv"
+schema: "main"
+"
+[0m20:15:13.910138 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:15:13.910638 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='fintech_ltv'
+        and type='sqlite'
+    
+  
+[0m20:15:13.911226 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:15:13.913033 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m20:15:13.915262 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:15:13.915758 [debug] [ThreadPool]: On create_fintech_ltv_main: BEGIN
+[0m20:15:13.916678 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:15:13.917295 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:15:13.917912 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+    
+        create schema if not exists "fintech_ltv"."main"
+    
+[0m20:15:13.918995 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:15:13.920409 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:15:13.921073 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:15:13.921680 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:15:13.922675 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:15:13.923243 [debug] [ThreadPool]: On create_fintech_ltv_main: Close
+[0m20:15:13.931537 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main'
+[0m20:15:13.939992 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:15:13.940761 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m20:15:13.941349 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:15:13.942447 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:15:13.942996 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:15:13.943568 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:15:13.967865 [debug] [ThreadPool]: SQL status: OK in 0.024 seconds
+[0m20:15:13.970320 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m20:15:13.972041 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m20:15:13.972573 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m20:15:13.973301 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main, now list_fintech_ltv_main_main_fintech_ltv)
+[0m20:15:13.976568 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:15:13.977037 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m20:15:13.977443 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:15:13.978225 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:15:13.979057 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:15:13.979516 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:15:13.984607 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m20:15:13.986590 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m20:15:13.987415 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:15:13.987805 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m20:15:13.989288 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7b887cf0-3be5-453b-a53b-0c24536346a2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B7D3520>]}
+[0m20:15:13.989985 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:15:13.990492 [debug] [MainThread]: On master: BEGIN
+[0m20:15:13.990838 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:15:13.991701 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:15:13.992214 [debug] [MainThread]: On master: COMMIT
+[0m20:15:13.992741 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:15:13.993212 [debug] [MainThread]: On master: COMMIT
+[0m20:15:13.994012 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:15:13.994524 [debug] [MainThread]: On master: Close
+[0m20:15:14.001063 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m20:15:14.001801 [info ] [Thread-1 (]: 1 of 1 START sql table model main.mart_ltv_summary ............................. [RUN]
+[0m20:15:14.003123 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.mart_ltv_summary'
+[0m20:15:14.003829 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m20:15:14.017516 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:15:14.018940 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m20:15:14.071676 [debug] [Thread-1 (]: Writing runtime sql for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:15:14.073359 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:15:14.074263 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: BEGIN
+[0m20:15:14.075222 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:15:14.076514 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:15:14.077304 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:15:14.078050 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+    
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
+    );
+  
+  
+[0m20:15:14.106690 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+    
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
+    );
+  
+  
+[0m20:15:14.107593 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m20:15:14.108284 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: ROLLBACK
+[0m20:15:14.119184 [debug] [Thread-1 (]: Failed to rollback 'model.fintech_dbt.mart_ltv_summary'
+[0m20:15:14.119734 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: Close
+[0m20:15:14.127323 [debug] [Thread-1 (]: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Binder Error: No function matches the given name and argument types 'avg(VARCHAR)'. You might need to add explicit type casts.
+  	Candidate functions:
+  	avg(DECIMAL) -> DECIMAL
+  	avg(SMALLINT) -> DOUBLE
+  	avg(INTEGER) -> DOUBLE
+  	avg(BIGINT) -> DOUBLE
+  	avg(HUGEINT) -> DOUBLE
+  	avg(INTERVAL) -> INTERVAL
+  	avg(DOUBLE) -> DOUBLE
+  	avg(TIMESTAMP) -> TIMESTAMP
+  	avg(TIMESTAMP WITH TIME ZONE) -> TIMESTAMP WITH TIME ZONE
+  	avg(TIME) -> TIME
+  	avg(TIME WITH TIME ZONE) -> TIME WITH TIME ZONE
+  
+  
+  LINE 53:     AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+               ^
+[0m20:15:14.130525 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7b887cf0-3be5-453b-a53b-0c24536346a2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B4C7110>]}
+[0m20:15:14.131639 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model main.mart_ltv_summary .................... [[31mERROR[0m in 0.13s]
+[0m20:15:14.133179 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m20:15:14.134161 [debug] [Thread-4 (]: Marking all children of 'model.fintech_dbt.mart_ltv_summary' to be skipped because of status 'error'.  Reason: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Binder Error: No function matches the given name and argument types 'avg(VARCHAR)'. You might need to add explicit type casts.
+  	Candidate functions:
+  	avg(DECIMAL) -> DECIMAL
+  	avg(SMALLINT) -> DOUBLE
+  	avg(INTEGER) -> DOUBLE
+  	avg(BIGINT) -> DOUBLE
+  	avg(HUGEINT) -> DOUBLE
+  	avg(INTERVAL) -> INTERVAL
+  	avg(DOUBLE) -> DOUBLE
+  	avg(TIMESTAMP) -> TIMESTAMP
+  	avg(TIMESTAMP WITH TIME ZONE) -> TIMESTAMP WITH TIME ZONE
+  	avg(TIME) -> TIME
+  	avg(TIME WITH TIME ZONE) -> TIME WITH TIME ZONE
+  
+  
+  LINE 53:     AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+               ^.
+[0m20:15:14.136612 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:15:14.137077 [debug] [MainThread]: On master: BEGIN
+[0m20:15:14.137466 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:15:14.138317 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:15:14.138900 [debug] [MainThread]: On master: COMMIT
+[0m20:15:14.139759 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:15:14.140565 [debug] [MainThread]: On master: COMMIT
+[0m20:15:14.141688 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:15:14.142496 [debug] [MainThread]: On master: Close
+[0m20:15:14.143322 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:15:14.143798 [debug] [MainThread]: Connection 'create_fintech_ltv_main' was properly closed.
+[0m20:15:14.144574 [debug] [MainThread]: Connection 'list_fintech_ltv_main_main_fintech_ltv' was properly closed.
+[0m20:15:14.145312 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m20:15:14.146078 [info ] [MainThread]: 
+[0m20:15:14.147084 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.40 seconds (0.40s).
+[0m20:15:14.149130 [debug] [MainThread]: Command end result
+[0m20:15:14.190981 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:15:14.195360 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:15:14.204702 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m20:15:14.205358 [info ] [MainThread]: 
+[0m20:15:14.206342 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:15:14.207347 [info ] [MainThread]: 
+[0m20:15:14.208562 [error] [MainThread]: [31mFailure in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)[0m
+[0m20:15:14.209780 [error] [MainThread]:   Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Binder Error: No function matches the given name and argument types 'avg(VARCHAR)'. You might need to add explicit type casts.
+  	Candidate functions:
+  	avg(DECIMAL) -> DECIMAL
+  	avg(SMALLINT) -> DOUBLE
+  	avg(INTEGER) -> DOUBLE
+  	avg(BIGINT) -> DOUBLE
+  	avg(HUGEINT) -> DOUBLE
+  	avg(INTERVAL) -> INTERVAL
+  	avg(DOUBLE) -> DOUBLE
+  	avg(TIMESTAMP) -> TIMESTAMP
+  	avg(TIMESTAMP WITH TIME ZONE) -> TIMESTAMP WITH TIME ZONE
+  	avg(TIME) -> TIME
+  	avg(TIME WITH TIME ZONE) -> TIME WITH TIME ZONE
+  
+  
+  LINE 53:     AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+               ^
+[0m20:15:14.212679 [info ] [MainThread]: 
+[0m20:15:14.213558 [info ] [MainThread]:   compiled code at target\compiled\fintech_dbt\models\marts\mart_ltv_summary.sql
+[0m20:15:14.214277 [info ] [MainThread]: 
+[0m20:15:14.215039 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:15:14.216546 [debug] [MainThread]: Command `dbt run` failed at 20:15:14.216355 after 2.39 seconds
+[0m20:15:14.217050 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B6C6FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B8AD8B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B8AEDF0>]}
+[0m20:15:14.217522 [debug] [MainThread]: Flushing usage events
+[0m20:15:15.715559 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:19:37.072907 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EC8FD010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289ED3ACA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EDA2FED0>]}
+
+
+============================== 20:19:37.080475 | 6b83ea38-8195-4dc3-8540-15b905b5a64f ==============================
+[0m20:19:37.080475 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:19:37.081919 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select mart_ltv_summary', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m20:19:37.450588 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6b83ea38-8195-4dc3-8540-15b905b5a64f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289ECD81810>]}
+[0m20:19:37.546830 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6b83ea38-8195-4dc3-8540-15b905b5a64f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EEE0C050>]}
+[0m20:19:37.551388 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:19:37.909728 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:19:38.173789 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:19:38.174664 [debug] [MainThread]: Partial parsing: updated file: fintech_dbt://models\marts\mart_ltv_summary.sql
+[0m20:19:38.571748 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6b83ea38-8195-4dc3-8540-15b905b5a64f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EEAEF950>]}
+[0m20:19:38.749516 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:19:38.753320 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:19:38.801694 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6b83ea38-8195-4dc3-8540-15b905b5a64f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EB199310>]}
+[0m20:19:38.802528 [info ] [MainThread]: Found 1 seed, 3 models, 1 source, 472 macros
+[0m20:19:38.803609 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b83ea38-8195-4dc3-8540-15b905b5a64f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EECABBD0>]}
+[0m20:19:38.806084 [info ] [MainThread]: 
+[0m20:19:38.807047 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:19:38.808035 [info ] [MainThread]: 
+[0m20:19:38.809363 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m20:19:38.811112 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv'
+[0m20:19:38.927726 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv"
+[0m20:19:38.928209 [debug] [ThreadPool]: On list_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"fintech_ltv"'
+    
+  
+  
+[0m20:19:38.928596 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:19:38.957628 [debug] [ThreadPool]: SQL status: OK in 0.029 seconds
+[0m20:19:38.959588 [debug] [ThreadPool]: On list_fintech_ltv: Close
+[0m20:19:38.960536 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv, now create_fintech_ltv_main)
+[0m20:19:38.961230 [debug] [ThreadPool]: Creating schema "database: "fintech_ltv"
+schema: "main"
+"
+[0m20:19:38.969287 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:19:38.969768 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='fintech_ltv'
+        and type='sqlite'
+    
+  
+[0m20:19:38.970217 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:19:38.971701 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:19:38.973567 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:19:38.974069 [debug] [ThreadPool]: On create_fintech_ltv_main: BEGIN
+[0m20:19:38.974858 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:19:38.975371 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:19:38.975917 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+    
+        create schema if not exists "fintech_ltv"."main"
+    
+[0m20:19:38.976912 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:19:38.978308 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:19:38.978831 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:19:38.979306 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:19:38.980174 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:19:38.980699 [debug] [ThreadPool]: On create_fintech_ltv_main: Close
+[0m20:19:38.988711 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main'
+[0m20:19:38.996044 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:19:38.996501 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m20:19:38.996851 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:19:38.997658 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:19:38.998172 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:19:38.998767 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:19:39.021682 [debug] [ThreadPool]: SQL status: OK in 0.022 seconds
+[0m20:19:39.023572 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m20:19:39.025294 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m20:19:39.025905 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m20:19:39.026779 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main, now list_fintech_ltv_main_main_fintech_ltv)
+[0m20:19:39.031047 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:19:39.031627 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m20:19:39.032147 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:19:39.033080 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:19:39.033645 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:19:39.034241 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:19:39.041411 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m20:19:39.043396 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m20:19:39.044206 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:19:39.044596 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m20:19:39.046027 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b83ea38-8195-4dc3-8540-15b905b5a64f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EF403450>]}
+[0m20:19:39.046734 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:19:39.047269 [debug] [MainThread]: On master: BEGIN
+[0m20:19:39.047615 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:19:39.048510 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:19:39.049057 [debug] [MainThread]: On master: COMMIT
+[0m20:19:39.049592 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:19:39.050059 [debug] [MainThread]: On master: COMMIT
+[0m20:19:39.050929 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:19:39.051450 [debug] [MainThread]: On master: Close
+[0m20:19:39.058072 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m20:19:39.058791 [info ] [Thread-1 (]: 1 of 1 START sql table model main.mart_ltv_summary ............................. [RUN]
+[0m20:19:39.059981 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.mart_ltv_summary'
+[0m20:19:39.060679 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m20:19:39.074121 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:19:39.075644 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m20:19:39.131988 [debug] [Thread-1 (]: Writing runtime sql for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:19:39.133815 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:19:39.134523 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: BEGIN
+[0m20:19:39.134978 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:19:39.136141 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:19:39.136818 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:19:39.137622 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        AVG(CAST(App_Usage_Frequency AS DOUBLE)) AS Avg_App_Usage_Frequency,        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+    
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
+    );
+  
+  
+[0m20:19:39.146334 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        AVG(CAST(App_Usage_Frequency AS DOUBLE)) AS Avg_App_Usage_Frequency,        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+    
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
+    );
+  
+  
+[0m20:19:39.147105 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m20:19:39.147789 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: ROLLBACK
+[0m20:19:39.159990 [debug] [Thread-1 (]: Failed to rollback 'model.fintech_dbt.mart_ltv_summary'
+[0m20:19:39.160736 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: Close
+[0m20:19:39.168004 [debug] [Thread-1 (]: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Binder Error: column "Location" must appear in the GROUP BY clause or must be part of an aggregate function.
+  Either add it to the GROUP BY list, or use "ANY_VALUE(Location)" if the exact value of "Location" is not important.
+  
+  LINE 15:         Location,
+                   ^
+[0m20:19:39.171097 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b83ea38-8195-4dc3-8540-15b905b5a64f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EF0F7110>]}
+[0m20:19:39.172149 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model main.mart_ltv_summary .................... [[31mERROR[0m in 0.11s]
+[0m20:19:39.173783 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m20:19:39.174765 [debug] [Thread-4 (]: Marking all children of 'model.fintech_dbt.mart_ltv_summary' to be skipped because of status 'error'.  Reason: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Binder Error: column "Location" must appear in the GROUP BY clause or must be part of an aggregate function.
+  Either add it to the GROUP BY list, or use "ANY_VALUE(Location)" if the exact value of "Location" is not important.
+  
+  LINE 15:         Location,
+                   ^.
+[0m20:19:39.177179 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:19:39.177684 [debug] [MainThread]: On master: BEGIN
+[0m20:19:39.178091 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:19:39.179521 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:19:39.180419 [debug] [MainThread]: On master: COMMIT
+[0m20:19:39.181264 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:19:39.182096 [debug] [MainThread]: On master: COMMIT
+[0m20:19:39.183415 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:19:39.184280 [debug] [MainThread]: On master: Close
+[0m20:19:39.185206 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:19:39.185875 [debug] [MainThread]: Connection 'create_fintech_ltv_main' was properly closed.
+[0m20:19:39.186530 [debug] [MainThread]: Connection 'list_fintech_ltv_main_main_fintech_ltv' was properly closed.
+[0m20:19:39.187180 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m20:19:39.187909 [info ] [MainThread]: 
+[0m20:19:39.188987 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.38 seconds (0.38s).
+[0m20:19:39.192641 [debug] [MainThread]: Command end result
+[0m20:19:39.231915 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:19:39.235746 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:19:39.245049 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m20:19:39.245720 [info ] [MainThread]: 
+[0m20:19:39.246686 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:19:39.248725 [info ] [MainThread]: 
+[0m20:19:39.250348 [error] [MainThread]: [31mFailure in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)[0m
+[0m20:19:39.251527 [error] [MainThread]:   Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Binder Error: column "Location" must appear in the GROUP BY clause or must be part of an aggregate function.
+  Either add it to the GROUP BY list, or use "ANY_VALUE(Location)" if the exact value of "Location" is not important.
+  
+  LINE 15:         Location,
+                   ^
+[0m20:19:39.253304 [info ] [MainThread]: 
+[0m20:19:39.254347 [info ] [MainThread]:   compiled code at target\compiled\fintech_dbt\models\marts\mart_ltv_summary.sql
+[0m20:19:39.255268 [info ] [MainThread]: 
+[0m20:19:39.256201 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:19:39.259214 [debug] [MainThread]: Command `dbt run` failed at 20:19:39.258913 after 2.37 seconds
+[0m20:19:39.260171 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EF2F6FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EF4D98B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000289EF4DAE90>]}
+[0m20:19:39.261157 [debug] [MainThread]: Flushing usage events
+[0m20:19:40.746214 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:38:18.924143 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E38DBC1010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E38E66CA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E38ECEFED0>]}
+
+
+============================== 20:38:18.934676 | 9048044f-6e5f-4145-bd93-f9b8fa7f01b3 ==============================
+[0m20:38:18.934676 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:38:18.935987 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'invocation_command': 'dbt run --select mart_ltv_summary', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m20:38:19.894883 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9048044f-6e5f-4145-bd93-f9b8fa7f01b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E38E045810>]}
+[0m20:38:20.030693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9048044f-6e5f-4145-bd93-f9b8fa7f01b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E3900A0050>]}
+[0m20:38:20.036555 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:38:20.444235 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:38:21.026148 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:38:21.027018 [debug] [MainThread]: Partial parsing: updated file: fintech_dbt://models\marts\mart_ltv_summary.sql
+[0m20:38:21.460629 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '9048044f-6e5f-4145-bd93-f9b8fa7f01b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E38EDE3950>]}
+[0m20:38:21.652062 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:38:21.657546 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:38:21.728390 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '9048044f-6e5f-4145-bd93-f9b8fa7f01b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E38C449310>]}
+[0m20:38:21.730068 [info ] [MainThread]: Found 1 seed, 3 models, 1 source, 472 macros
+[0m20:38:21.731935 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9048044f-6e5f-4145-bd93-f9b8fa7f01b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E38FF6FBD0>]}
+[0m20:38:21.741347 [info ] [MainThread]: 
+[0m20:38:21.743123 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:38:21.745793 [info ] [MainThread]: 
+[0m20:38:21.748778 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m20:38:21.753256 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv'
+[0m20:38:21.948773 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv"
+[0m20:38:21.949352 [debug] [ThreadPool]: On list_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"fintech_ltv"'
+    
+  
+  
+[0m20:38:21.949739 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:38:22.063443 [debug] [ThreadPool]: SQL status: OK in 0.113 seconds
+[0m20:38:22.068120 [debug] [ThreadPool]: On list_fintech_ltv: Close
+[0m20:38:22.070100 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv, now create_fintech_ltv_main)
+[0m20:38:22.071934 [debug] [ThreadPool]: Creating schema "database: "fintech_ltv"
+schema: "main"
+"
+[0m20:38:22.093381 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:38:22.094713 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='fintech_ltv'
+        and type='sqlite'
+    
+  
+[0m20:38:22.095798 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:38:22.099270 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m20:38:22.103271 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:38:22.104329 [debug] [ThreadPool]: On create_fintech_ltv_main: BEGIN
+[0m20:38:22.106312 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:38:22.107480 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:38:22.108256 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+    
+        create schema if not exists "fintech_ltv"."main"
+    
+[0m20:38:22.112299 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m20:38:22.114822 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:38:22.115646 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:38:22.116651 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:38:22.118111 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:38:22.119225 [debug] [ThreadPool]: On create_fintech_ltv_main: Close
+[0m20:38:22.133873 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:38:22.148638 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:38:22.149787 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m20:38:22.150766 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:38:22.152493 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m20:38:22.153540 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:38:22.154658 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:38:22.215923 [debug] [ThreadPool]: SQL status: OK in 0.060 seconds
+[0m20:38:22.219497 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m20:38:22.224005 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:38:22.225119 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m20:38:22.226562 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main_main_fintech_ltv, now list_fintech_ltv_main)
+[0m20:38:22.238589 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:38:22.240877 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m20:38:22.256506 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:38:22.259645 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m20:38:22.260750 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:38:22.261667 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:38:22.272547 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m20:38:22.274644 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m20:38:22.275656 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m20:38:22.276318 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m20:38:22.278123 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9048044f-6e5f-4145-bd93-f9b8fa7f01b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E390693520>]}
+[0m20:38:22.278724 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:38:22.279240 [debug] [MainThread]: On master: BEGIN
+[0m20:38:22.279607 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:38:22.280496 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:38:22.281038 [debug] [MainThread]: On master: COMMIT
+[0m20:38:22.281567 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:38:22.282060 [debug] [MainThread]: On master: COMMIT
+[0m20:38:22.282897 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:38:22.283416 [debug] [MainThread]: On master: Close
+[0m20:38:22.292916 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m20:38:22.293643 [info ] [Thread-1 (]: 1 of 1 START sql table model main.mart_ltv_summary ............................. [RUN]
+[0m20:38:22.294861 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.mart_ltv_summary'
+[0m20:38:22.295574 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m20:38:22.310365 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:38:22.312069 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m20:38:22.366117 [debug] [Thread-1 (]: Writing runtime sql for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:38:22.367746 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:38:22.368412 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: BEGIN
+[0m20:38:22.369060 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:38:22.370347 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:38:22.371005 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:38:22.371642 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC;
+    );
+  
+  
+[0m20:38:22.386249 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC;
+    );
+  
+  
+[0m20:38:22.387013 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m20:38:22.387739 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: ROLLBACK
+[0m20:38:22.412134 [debug] [Thread-1 (]: Failed to rollback 'model.fintech_dbt.mart_ltv_summary'
+[0m20:38:22.412692 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: Close
+[0m20:38:22.420909 [debug] [Thread-1 (]: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^
+[0m20:38:22.423939 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9048044f-6e5f-4145-bd93-f9b8fa7f01b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E390387110>]}
+[0m20:38:22.425061 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model main.mart_ltv_summary .................... [[31mERROR[0m in 0.13s]
+[0m20:38:22.426593 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m20:38:22.427560 [debug] [Thread-4 (]: Marking all children of 'model.fintech_dbt.mart_ltv_summary' to be skipped because of status 'error'.  Reason: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^.
+[0m20:38:22.430136 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:38:22.430995 [debug] [MainThread]: On master: BEGIN
+[0m20:38:22.431738 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:38:22.432954 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:38:22.433538 [debug] [MainThread]: On master: COMMIT
+[0m20:38:22.434066 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:38:22.434558 [debug] [MainThread]: On master: COMMIT
+[0m20:38:22.435484 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:38:22.436094 [debug] [MainThread]: On master: Close
+[0m20:38:22.436754 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:38:22.437264 [debug] [MainThread]: Connection 'create_fintech_ltv_main' was properly closed.
+[0m20:38:22.437738 [debug] [MainThread]: Connection 'list_fintech_ltv_main' was properly closed.
+[0m20:38:22.438197 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m20:38:22.442314 [info ] [MainThread]: 
+[0m20:38:22.443462 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.69 seconds (0.69s).
+[0m20:38:22.445007 [debug] [MainThread]: Command end result
+[0m20:38:22.491649 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:38:22.495257 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:38:22.507261 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m20:38:22.508299 [info ] [MainThread]: 
+[0m20:38:22.509322 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:38:22.510284 [info ] [MainThread]: 
+[0m20:38:22.511365 [error] [MainThread]: [31mFailure in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)[0m
+[0m20:38:22.512393 [error] [MainThread]:   Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^
+[0m20:38:22.513731 [info ] [MainThread]: 
+[0m20:38:22.516275 [info ] [MainThread]:   compiled code at target\compiled\fintech_dbt\models\marts\mart_ltv_summary.sql
+[0m20:38:22.517662 [info ] [MainThread]: 
+[0m20:38:22.518932 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:38:22.520956 [debug] [MainThread]: Command `dbt run` failed at 20:38:22.520737 after 3.82 seconds
+[0m20:38:22.521660 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E39058AFC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E39076EF30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E39076EE90>]}
+[0m20:38:22.522316 [debug] [MainThread]: Flushing usage events
+[0m20:38:24.323750 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:42:28.677529 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6D891010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6E33CA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6E9BFED0>]}
+
+
+============================== 20:42:28.684900 | f1da908c-ba24-44de-9c62-ae625a92dd6d ==============================
+[0m20:42:28.684900 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:42:28.686238 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt run --select mart_ltv_summary', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m20:42:29.091919 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f1da908c-ba24-44de-9c62-ae625a92dd6d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6DD11810>]}
+[0m20:42:29.191361 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f1da908c-ba24-44de-9c62-ae625a92dd6d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6FD7C050>]}
+[0m20:42:29.196994 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:42:29.561949 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:42:29.802517 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:42:29.802987 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m20:42:29.803330 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:42:29.876396 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f1da908c-ba24-44de-9c62-ae625a92dd6d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6FA7C450>]}
+[0m20:42:30.040542 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:42:30.044353 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:42:30.094632 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f1da908c-ba24-44de-9c62-ae625a92dd6d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6C139310>]}
+[0m20:42:30.095744 [info ] [MainThread]: Found 1 seed, 3 models, 1 source, 472 macros
+[0m20:42:30.096743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f1da908c-ba24-44de-9c62-ae625a92dd6d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6FAAA890>]}
+[0m20:42:30.099164 [info ] [MainThread]: 
+[0m20:42:30.100175 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:42:30.101246 [info ] [MainThread]: 
+[0m20:42:30.102685 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m20:42:30.104443 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv'
+[0m20:42:30.229115 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv"
+[0m20:42:30.229822 [debug] [ThreadPool]: On list_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"fintech_ltv"'
+    
+  
+  
+[0m20:42:30.230359 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:42:30.262130 [debug] [ThreadPool]: SQL status: OK in 0.032 seconds
+[0m20:42:30.264195 [debug] [ThreadPool]: On list_fintech_ltv: Close
+[0m20:42:30.265297 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv, now create_fintech_ltv_main)
+[0m20:42:30.265886 [debug] [ThreadPool]: Creating schema "database: "fintech_ltv"
+schema: "main"
+"
+[0m20:42:30.274565 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:42:30.275032 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='fintech_ltv'
+        and type='sqlite'
+    
+  
+[0m20:42:30.275473 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:42:30.277027 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:42:30.279167 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:42:30.279577 [debug] [ThreadPool]: On create_fintech_ltv_main: BEGIN
+[0m20:42:30.280455 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:42:30.281033 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:42:30.281543 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+    
+        create schema if not exists "fintech_ltv"."main"
+    
+[0m20:42:30.282600 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:42:30.284182 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:42:30.284693 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:42:30.285062 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:42:30.285851 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:42:30.286378 [debug] [ThreadPool]: On create_fintech_ltv_main: Close
+[0m20:42:30.294069 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main'
+[0m20:42:30.301803 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:42:30.302268 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m20:42:30.302632 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:42:30.303448 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:42:30.303963 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:42:30.304531 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:42:30.347799 [debug] [ThreadPool]: SQL status: OK in 0.043 seconds
+[0m20:42:30.351564 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m20:42:30.354217 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m20:42:30.355071 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m20:42:30.359141 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main, now list_fintech_ltv_main_main_fintech_ltv)
+[0m20:42:30.364703 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:42:30.365646 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m20:42:30.366486 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:42:30.368214 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m20:42:30.369401 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:42:30.370311 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:42:30.383247 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m20:42:30.386747 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m20:42:30.388321 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:42:30.389138 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m20:42:30.392451 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f1da908c-ba24-44de-9c62-ae625a92dd6d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB704281F0>]}
+[0m20:42:30.393907 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:42:30.394689 [debug] [MainThread]: On master: BEGIN
+[0m20:42:30.395425 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:42:30.397055 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m20:42:30.398219 [debug] [MainThread]: On master: COMMIT
+[0m20:42:30.399184 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:42:30.400040 [debug] [MainThread]: On master: COMMIT
+[0m20:42:30.401520 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:42:30.402792 [debug] [MainThread]: On master: Close
+[0m20:42:30.411851 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m20:42:30.413215 [info ] [Thread-1 (]: 1 of 1 START sql table model main.mart_ltv_summary ............................. [RUN]
+[0m20:42:30.415420 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.mart_ltv_summary'
+[0m20:42:30.416807 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m20:42:30.448438 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:42:30.451372 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m20:42:30.506791 [debug] [Thread-1 (]: Writing runtime sql for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:42:30.508278 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:42:30.509007 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: BEGIN
+[0m20:42:30.509446 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:42:30.510675 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:42:30.511384 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:42:30.512147 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC;
+    );
+  
+  
+[0m20:42:30.513713 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC;
+    );
+  
+  
+[0m20:42:30.514531 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m20:42:30.515283 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: ROLLBACK
+[0m20:42:30.526133 [debug] [Thread-1 (]: Failed to rollback 'model.fintech_dbt.mart_ltv_summary'
+[0m20:42:30.526654 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: Close
+[0m20:42:30.533339 [debug] [Thread-1 (]: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^
+[0m20:42:30.536613 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f1da908c-ba24-44de-9c62-ae625a92dd6d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB700EA8D0>]}
+[0m20:42:30.537733 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model main.mart_ltv_summary .................... [[31mERROR[0m in 0.12s]
+[0m20:42:30.539328 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m20:42:30.540317 [debug] [Thread-4 (]: Marking all children of 'model.fintech_dbt.mart_ltv_summary' to be skipped because of status 'error'.  Reason: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^.
+[0m20:42:30.542865 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:42:30.543303 [debug] [MainThread]: On master: BEGIN
+[0m20:42:30.543656 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:42:30.544599 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:42:30.544994 [debug] [MainThread]: On master: COMMIT
+[0m20:42:30.545358 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:42:30.545836 [debug] [MainThread]: On master: COMMIT
+[0m20:42:30.546590 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:42:30.547113 [debug] [MainThread]: On master: Close
+[0m20:42:30.547771 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:42:30.548227 [debug] [MainThread]: Connection 'create_fintech_ltv_main' was properly closed.
+[0m20:42:30.548704 [debug] [MainThread]: Connection 'list_fintech_ltv_main_main_fintech_ltv' was properly closed.
+[0m20:42:30.549138 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m20:42:30.549736 [info ] [MainThread]: 
+[0m20:42:30.550506 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.45 seconds (0.45s).
+[0m20:42:30.552333 [debug] [MainThread]: Command end result
+[0m20:42:30.656368 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:42:30.659966 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:42:30.670236 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m20:42:30.670917 [info ] [MainThread]: 
+[0m20:42:30.672001 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:42:30.672980 [info ] [MainThread]: 
+[0m20:42:30.674045 [error] [MainThread]: [31mFailure in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)[0m
+[0m20:42:30.675132 [error] [MainThread]:   Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Parser Error: syntax error at or near ";"
+  
+  LINE 60: ORDER BY Avg_LTV DESC;
+                                ^
+[0m20:42:30.676372 [info ] [MainThread]: 
+[0m20:42:30.677387 [info ] [MainThread]:   compiled code at target\compiled\fintech_dbt\models\marts\mart_ltv_summary.sql
+[0m20:42:30.678259 [info ] [MainThread]: 
+[0m20:42:30.679207 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:42:30.680868 [debug] [MainThread]: Command `dbt run` failed at 20:42:30.680637 after 2.26 seconds
+[0m20:42:30.681549 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB7010A2B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6FCE99F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB6FCE9F90>]}
+[0m20:42:30.682163 [debug] [MainThread]: Flushing usage events
+[0m20:42:32.681616 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:43:55.242549 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F1B9D010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F264CA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F2CCFED0>]}
+
+
+============================== 20:43:55.249770 | 17912eda-0e61-4b1c-88c7-422cd5e3394b ==============================
+[0m20:43:55.249770 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:43:55.251040 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select mart_ltv_summary', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m20:43:55.644570 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '17912eda-0e61-4b1c-88c7-422cd5e3394b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F2025810>]}
+[0m20:43:55.770217 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '17912eda-0e61-4b1c-88c7-422cd5e3394b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F408C050>]}
+[0m20:43:55.774629 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:43:56.239823 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:43:56.578361 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:43:56.579067 [debug] [MainThread]: Partial parsing: updated file: fintech_dbt://models\marts\mart_ltv_summary.sql
+[0m20:43:56.969167 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '17912eda-0e61-4b1c-88c7-422cd5e3394b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F3D8F950>]}
+[0m20:43:57.166523 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:43:57.170261 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:43:57.218240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '17912eda-0e61-4b1c-88c7-422cd5e3394b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F0429310>]}
+[0m20:43:57.219303 [info ] [MainThread]: Found 1 seed, 3 models, 1 source, 472 macros
+[0m20:43:57.220473 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '17912eda-0e61-4b1c-88c7-422cd5e3394b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F3FBBBD0>]}
+[0m20:43:57.223023 [info ] [MainThread]: 
+[0m20:43:57.223914 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:43:57.224938 [info ] [MainThread]: 
+[0m20:43:57.226582 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m20:43:57.228812 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv'
+[0m20:43:57.394047 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv"
+[0m20:43:57.395010 [debug] [ThreadPool]: On list_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"fintech_ltv"'
+    
+  
+  
+[0m20:43:57.395827 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:43:57.452470 [debug] [ThreadPool]: SQL status: OK in 0.057 seconds
+[0m20:43:57.455584 [debug] [ThreadPool]: On list_fintech_ltv: Close
+[0m20:43:57.456951 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv, now create_fintech_ltv_main)
+[0m20:43:57.457777 [debug] [ThreadPool]: Creating schema "database: "fintech_ltv"
+schema: "main"
+"
+[0m20:43:57.470839 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:43:57.471757 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='fintech_ltv'
+        and type='sqlite'
+    
+  
+[0m20:43:57.472551 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:43:57.474970 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m20:43:57.478228 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:43:57.479221 [debug] [ThreadPool]: On create_fintech_ltv_main: BEGIN
+[0m20:43:57.480358 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:43:57.480962 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:43:57.481530 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+    
+        create schema if not exists "fintech_ltv"."main"
+    
+[0m20:43:57.483127 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:43:57.484516 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:43:57.485117 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:43:57.485663 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:43:57.486569 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:43:57.487174 [debug] [ThreadPool]: On create_fintech_ltv_main: Close
+[0m20:43:57.497292 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:43:57.504928 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:43:57.505533 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m20:43:57.506047 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:43:57.507062 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:43:57.507641 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:43:57.508107 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:43:57.537720 [debug] [ThreadPool]: SQL status: OK in 0.029 seconds
+[0m20:43:57.539836 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m20:43:57.541419 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:43:57.542002 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m20:43:57.545160 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main_main_fintech_ltv, now list_fintech_ltv_main)
+[0m20:43:57.549286 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:43:57.549759 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m20:43:57.550134 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:43:57.551075 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:43:57.551670 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:43:57.552170 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:43:57.557538 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m20:43:57.559607 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m20:43:57.560478 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m20:43:57.560892 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m20:43:57.562818 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '17912eda-0e61-4b1c-88c7-422cd5e3394b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F4683520>]}
+[0m20:43:57.563620 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:43:57.564055 [debug] [MainThread]: On master: BEGIN
+[0m20:43:57.564433 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:43:57.565373 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:43:57.565923 [debug] [MainThread]: On master: COMMIT
+[0m20:43:57.566464 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:43:57.566968 [debug] [MainThread]: On master: COMMIT
+[0m20:43:57.567821 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:43:57.568350 [debug] [MainThread]: On master: Close
+[0m20:43:57.574009 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m20:43:57.575014 [info ] [Thread-1 (]: 1 of 1 START sql table model main.mart_ltv_summary ............................. [RUN]
+[0m20:43:57.576269 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.mart_ltv_summary'
+[0m20:43:57.576965 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m20:43:57.587685 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:43:57.588968 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m20:43:57.647808 [debug] [Thread-1 (]: Writing runtime sql for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:43:57.649396 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:43:57.650590 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: BEGIN
+[0m20:43:57.651257 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:43:57.652526 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:43:57.653224 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:43:57.654062 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
+    );
+  
+  
+[0m20:43:57.721128 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      -- models/marts/mart_ltv_summary.sql
+
+WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
+    );
+  
+  
+[0m20:43:57.722492 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m20:43:57.724055 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: ROLLBACK
+[0m20:43:57.747083 [debug] [Thread-1 (]: Failed to rollback 'model.fintech_dbt.mart_ltv_summary'
+[0m20:43:57.748579 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: Close
+[0m20:43:57.763637 [debug] [Thread-1 (]: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Conversion Error: Could not convert string 'Monthly' to DOUBLE when casting from source column App_Usage_Frequency
+  
+  LINE 24:         CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+                   ^
+[0m20:43:57.767123 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '17912eda-0e61-4b1c-88c7-422cd5e3394b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F4377110>]}
+[0m20:43:57.768298 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model main.mart_ltv_summary .................... [[31mERROR[0m in 0.19s]
+[0m20:43:57.769881 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m20:43:57.770909 [debug] [Thread-4 (]: Marking all children of 'model.fintech_dbt.mart_ltv_summary' to be skipped because of status 'error'.  Reason: Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Conversion Error: Could not convert string 'Monthly' to DOUBLE when casting from source column App_Usage_Frequency
+  
+  LINE 24:         CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+                   ^.
+[0m20:43:57.773259 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:43:57.773849 [debug] [MainThread]: On master: BEGIN
+[0m20:43:57.774390 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:43:57.775393 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:43:57.775931 [debug] [MainThread]: On master: COMMIT
+[0m20:43:57.776450 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:43:57.776935 [debug] [MainThread]: On master: COMMIT
+[0m20:43:57.777958 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:43:57.778775 [debug] [MainThread]: On master: Close
+[0m20:43:57.779490 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:43:57.780220 [debug] [MainThread]: Connection 'create_fintech_ltv_main' was properly closed.
+[0m20:43:57.780714 [debug] [MainThread]: Connection 'list_fintech_ltv_main' was properly closed.
+[0m20:43:57.781261 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m20:43:57.781886 [info ] [MainThread]: 
+[0m20:43:57.782840 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.56 seconds (0.56s).
+[0m20:43:57.784807 [debug] [MainThread]: Command end result
+[0m20:43:57.831151 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:43:57.834732 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:43:57.844558 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m20:43:57.845395 [info ] [MainThread]: 
+[0m20:43:57.846579 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:43:57.847669 [info ] [MainThread]: 
+[0m20:43:57.848728 [error] [MainThread]: [31mFailure in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)[0m
+[0m20:43:57.849869 [error] [MainThread]:   Runtime Error in model mart_ltv_summary (models\marts\mart_ltv_summary.sql)
+  Conversion Error: Could not convert string 'Monthly' to DOUBLE when casting from source column App_Usage_Frequency
+  
+  LINE 24:         CAST(App_Usage_Frequency AS DOUBLE) AS App_Usage_Frequency,
+                   ^
+[0m20:43:57.851326 [info ] [MainThread]: 
+[0m20:43:57.852574 [info ] [MainThread]:   compiled code at target\compiled\fintech_dbt\models\marts\mart_ltv_summary.sql
+[0m20:43:57.853775 [info ] [MainThread]: 
+[0m20:43:57.854990 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:43:57.857282 [debug] [MainThread]: Command `dbt run` failed at 20:43:57.856922 after 2.82 seconds
+[0m20:43:57.858190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F4576FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F475EF30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2F475EE90>]}
+[0m20:43:57.859108 [debug] [MainThread]: Flushing usage events
+[0m20:43:59.476972 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:49:23.597420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BAD91010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BB83CA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BBEBFED0>]}
+
+
+============================== 20:49:23.608470 | 07c7ccfb-3d1e-40eb-971c-40357651ed9b ==============================
+[0m20:49:23.608470 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:49:23.609918 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select mart_ltv_summary', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\fintechLTV data\\fintech_dbt\\logs'}
+[0m20:49:24.406545 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '07c7ccfb-3d1e-40eb-971c-40357651ed9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BB211810>]}
+[0m20:49:24.537267 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '07c7ccfb-3d1e-40eb-971c-40357651ed9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BD2E0050>]}
+[0m20:49:24.543004 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:49:24.961564 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:49:25.714286 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:49:25.716874 [debug] [MainThread]: Partial parsing: updated file: fintech_dbt://models\marts\mart_ltv_summary.sql
+[0m20:49:26.215009 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '07c7ccfb-3d1e-40eb-971c-40357651ed9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BCF83950>]}
+[0m20:49:26.410748 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:49:26.421285 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:49:26.521828 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '07c7ccfb-3d1e-40eb-971c-40357651ed9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210B9629310>]}
+[0m20:49:26.523973 [info ] [MainThread]: Found 1 seed, 3 models, 1 source, 472 macros
+[0m20:49:26.526671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '07c7ccfb-3d1e-40eb-971c-40357651ed9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BD20FBD0>]}
+[0m20:49:26.533744 [info ] [MainThread]: 
+[0m20:49:26.536380 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:49:26.538407 [info ] [MainThread]: 
+[0m20:49:26.542541 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m20:49:26.548948 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv'
+[0m20:49:26.745048 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv"
+[0m20:49:26.745896 [debug] [ThreadPool]: On list_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"fintech_ltv"'
+    
+  
+  
+[0m20:49:26.746458 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:49:26.823107 [debug] [ThreadPool]: SQL status: OK in 0.077 seconds
+[0m20:49:26.826224 [debug] [ThreadPool]: On list_fintech_ltv: Close
+[0m20:49:26.827466 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv, now create_fintech_ltv_main)
+[0m20:49:26.828774 [debug] [ThreadPool]: Creating schema "database: "fintech_ltv"
+schema: "main"
+"
+[0m20:49:26.842225 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:49:26.843563 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='fintech_ltv'
+        and type='sqlite'
+    
+  
+[0m20:49:26.844205 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:49:26.846956 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m20:49:26.849296 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:49:26.849881 [debug] [ThreadPool]: On create_fintech_ltv_main: BEGIN
+[0m20:49:26.850863 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:49:26.851600 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:49:26.852408 [debug] [ThreadPool]: On create_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "create_fintech_ltv_main"} */
+
+    
+    
+        create schema if not exists "fintech_ltv"."main"
+    
+[0m20:49:26.854882 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m20:49:26.856963 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:49:26.857734 [debug] [ThreadPool]: Using duckdb connection "create_fintech_ltv_main"
+[0m20:49:26.858451 [debug] [ThreadPool]: On create_fintech_ltv_main: COMMIT
+[0m20:49:26.859646 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m20:49:26.860412 [debug] [ThreadPool]: On create_fintech_ltv_main: Close
+[0m20:49:26.870601 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_fintech_ltv_main'
+[0m20:49:26.883145 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:49:26.883797 [debug] [ThreadPool]: On list_fintech_ltv_main: BEGIN
+[0m20:49:26.884393 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:49:26.885498 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m20:49:26.886244 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main"
+[0m20:49:26.886979 [debug] [ThreadPool]: On list_fintech_ltv_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:49:26.971184 [debug] [ThreadPool]: SQL status: OK in 0.083 seconds
+[0m20:49:26.977587 [debug] [ThreadPool]: On list_fintech_ltv_main: ROLLBACK
+[0m20:49:26.982645 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main'
+[0m20:49:26.983592 [debug] [ThreadPool]: On list_fintech_ltv_main: Close
+[0m20:49:26.984931 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_fintech_ltv_main, now list_fintech_ltv_main_main_fintech_ltv)
+[0m20:49:26.990373 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:49:26.991146 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: BEGIN
+[0m20:49:26.991857 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:49:26.993866 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m20:49:26.994970 [debug] [ThreadPool]: Using duckdb connection "list_fintech_ltv_main_main_fintech_ltv"
+[0m20:49:26.995745 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "connection_name": "list_fintech_ltv_main_main_fintech_ltv"} */
+select
+      'fintech_ltv' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_main_fintech_ltv'
+    and lower(table_catalog) = 'fintech_ltv'
+  
+[0m20:49:27.005318 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m20:49:27.008375 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: ROLLBACK
+[0m20:49:27.009529 [debug] [ThreadPool]: Failed to rollback 'list_fintech_ltv_main_main_fintech_ltv'
+[0m20:49:27.010057 [debug] [ThreadPool]: On list_fintech_ltv_main_main_fintech_ltv: Close
+[0m20:49:27.011593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '07c7ccfb-3d1e-40eb-971c-40357651ed9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BD8D3450>]}
+[0m20:49:27.012186 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:49:27.012579 [debug] [MainThread]: On master: BEGIN
+[0m20:49:27.012964 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:49:27.013900 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:49:27.014511 [debug] [MainThread]: On master: COMMIT
+[0m20:49:27.014926 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:49:27.015316 [debug] [MainThread]: On master: COMMIT
+[0m20:49:27.016050 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:49:27.016596 [debug] [MainThread]: On master: Close
+[0m20:49:27.024085 [debug] [Thread-1 (]: Began running node model.fintech_dbt.mart_ltv_summary
+[0m20:49:27.024864 [info ] [Thread-1 (]: 1 of 1 START sql table model main.mart_ltv_summary ............................. [RUN]
+[0m20:49:27.026116 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.fintech_dbt.mart_ltv_summary'
+[0m20:49:27.026830 [debug] [Thread-1 (]: Began compiling node model.fintech_dbt.mart_ltv_summary
+[0m20:49:27.037674 [debug] [Thread-1 (]: Writing injected SQL for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.039024 [debug] [Thread-1 (]: Began executing node model.fintech_dbt.mart_ltv_summary
+[0m20:49:27.127272 [debug] [Thread-1 (]: Writing runtime sql for node "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.129685 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.130873 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: BEGIN
+[0m20:49:27.132003 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:49:27.134382 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m20:49:27.135635 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.137175 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+  
+    
+    
+
+    create  table
+      "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp"
+  
+    as (
+      WITH customer_metrics AS (
+    SELECT
+        Location,
+        Income_Level,
+        Total_Transactions,
+        Avg_Transaction_Value,
+        Max_Transaction_Value,
+        Min_Transaction_Value,
+        Total_Spent,
+        Active_Days,
+        Loyalty_Points_Earned,
+        CASE App_Usage_Frequency
+            WHEN 'Daily' THEN 30
+            WHEN 'Weekly' THEN 4
+            WHEN 'Monthly' THEN 1
+            ELSE 0
+        END AS App_Usage_Frequency_Num,
+        Customer_Satisfaction_Score,
+        LTV
+    FROM "fintech_ltv"."main"."int_customer_metrics"
+)
+
+SELECT
+    Location,
+    Income_Level,
+
+    -- LTV Metrics
+    COUNT(*) AS Num_Customers,
+    AVG(LTV) AS Avg_LTV,
+    MIN(LTV) AS Min_LTV,
+    MAX(LTV) AS Max_LTV,
+    SUM(LTV) AS Total_LTV,
+
+    -- Transaction Metrics
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Total_Transactions) AS Avg_Transactions_Per_Customer,
+    AVG(Avg_Transaction_Value) AS Avg_Transaction_Value_Per_Customer,
+    MAX(Max_Transaction_Value) AS Max_Transaction_Value,
+    MIN(Min_Transaction_Value) AS Min_Transaction_Value,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(Total_Spent) AS Avg_Spent_Per_Customer,
+
+    -- Engagement Metrics
+    AVG(Active_Days) AS Avg_Active_Days,
+    AVG(Loyalty_Points_Earned) AS Avg_Loyalty_Points,
+    AVG(App_Usage_Frequency_Num) AS Avg_App_Usage_Frequency,
+
+    -- Customer Satisfaction
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
+
+FROM customer_metrics
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
+    );
+  
+  
+[0m20:49:27.180642 [debug] [Thread-1 (]: SQL status: OK in 0.042 seconds
+[0m20:49:27.196490 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.197740 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'mart_ltv_summary'
+  
+[0m20:49:27.200276 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:49:27.203916 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.205155 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'mart_ltv_summary'
+  
+[0m20:49:27.207709 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:49:27.225319 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.226425 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+alter table "fintech_ltv"."main"."mart_ltv_summary" rename to "mart_ltv_summary__dbt_backup"
+[0m20:49:27.228592 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:49:27.236495 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.237696 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+alter table "fintech_ltv"."main"."mart_ltv_summary__dbt_tmp" rename to "mart_ltv_summary"
+[0m20:49:27.239527 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m20:49:27.284263 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: COMMIT
+[0m20:49:27.284956 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.285524 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: COMMIT
+[0m20:49:27.290044 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m20:49:27.299063 [debug] [Thread-1 (]: Using duckdb connection "model.fintech_dbt.mart_ltv_summary"
+[0m20:49:27.299697 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "fintech_dbt_profile", "target_name": "dev", "node_id": "model.fintech_dbt.mart_ltv_summary"} */
+
+      drop table if exists "fintech_ltv"."main"."mart_ltv_summary__dbt_backup" cascade
+    
+[0m20:49:27.302443 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m20:49:27.306931 [debug] [Thread-1 (]: On model.fintech_dbt.mart_ltv_summary: Close
+[0m20:49:27.311484 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '07c7ccfb-3d1e-40eb-971c-40357651ed9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BD5C7110>]}
+[0m20:49:27.313010 [info ] [Thread-1 (]: 1 of 1 OK created sql table model main.mart_ltv_summary ........................ [[32mOK[0m in 0.28s]
+[0m20:49:27.314797 [debug] [Thread-1 (]: Finished running node model.fintech_dbt.mart_ltv_summary
+[0m20:49:27.316502 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:49:27.316980 [debug] [MainThread]: On master: BEGIN
+[0m20:49:27.317361 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:49:27.318213 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m20:49:27.318766 [debug] [MainThread]: On master: COMMIT
+[0m20:49:27.319346 [debug] [MainThread]: Using duckdb connection "master"
+[0m20:49:27.319751 [debug] [MainThread]: On master: COMMIT
+[0m20:49:27.320501 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m20:49:27.321046 [debug] [MainThread]: On master: Close
+[0m20:49:27.321698 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:49:27.322187 [debug] [MainThread]: Connection 'create_fintech_ltv_main' was properly closed.
+[0m20:49:27.322649 [debug] [MainThread]: Connection 'list_fintech_ltv_main_main_fintech_ltv' was properly closed.
+[0m20:49:27.323137 [debug] [MainThread]: Connection 'model.fintech_dbt.mart_ltv_summary' was properly closed.
+[0m20:49:27.324874 [info ] [MainThread]: 
+[0m20:49:27.325747 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.78 seconds (0.78s).
+[0m20:49:27.327614 [debug] [MainThread]: Command end result
+[0m20:49:27.433928 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\fintechLTV data\fintech_dbt\target\manifest.json
+[0m20:49:27.439118 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\fintechLTV data\fintech_dbt\target\semantic_manifest.json
+[0m20:49:27.456894 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\fintechLTV data\fintech_dbt\target\run_results.json
+[0m20:49:27.457728 [info ] [MainThread]: 
+[0m20:49:27.493118 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:49:27.496999 [info ] [MainThread]: 
+[0m20:49:27.498587 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:49:27.501837 [debug] [MainThread]: Command `dbt run` succeeded at 20:49:27.501521 after 4.10 seconds
+[0m20:49:27.503407 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BD7C6FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BDAE8CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210BDAE91D0>]}
+[0m20:49:27.504237 [debug] [MainThread]: Flushing usage events
+[0m20:49:30.558820 [debug] [MainThread]: An error was encountered while trying to flush usage events

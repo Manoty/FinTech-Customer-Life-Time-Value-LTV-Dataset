@@ -1,4 +1,5 @@
 -- models/intermediate/int_customer_metrics.sql
+
 SELECT
     Customer_ID,
     Age,
