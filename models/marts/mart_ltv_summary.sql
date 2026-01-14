@@ -1,9 +1,11 @@
+-- models/marts/mart_ltv_summary.sql
 SELECT
-    location,
-    income_level,
-    COUNT(DISTINCT customer_id) AS total_customers,
-    SUM(total_spent) AS total_revenue,
-    AVG(ltv) AS avg_ltv,
-    AVG(avg_daily_spend) AS avg_daily_spend
+    Location,
+    Income_Level,
+    SUM(Total_Spent) AS Total_Spent_Sum,
+    AVG(LTV) AS Avg_LTV,
+    SUM(Total_Transactions) AS Total_Transactions_Sum,
+    AVG(Customer_Satisfaction_Score) AS Avg_Customer_Satisfaction
 FROM {{ ref('int_customer_metrics') }}
-GROUP BY location, income_level
+GROUP BY Location, Income_Level
+ORDER BY Avg_LTV DESC
