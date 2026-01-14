@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: fintech_ltv
+    schema: main_main_fintech_ltv
+
+    tables:
+      - name: digital_wallet_ltv_dataset

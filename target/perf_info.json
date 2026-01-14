@@ -1,0 +1,56 @@
+{
+    "path_count": 135,
+    "parsed_path_count": 135,
+    "static_analysis_path_count": 3,
+    "static_analysis_parsed_path_count": 3,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.0691081000113627,
+    "load_macros_elapsed": 1.2453397999925073,
+    "parse_project_elapsed": 0.6705872000020463,
+    "patch_sources_elapsed": 0.027235000001383014,
+    "process_manifest_elapsed": 0.04718480000155978,
+    "load_all_elapsed": 2.1827801000035834,
+    "projects": [
+        {
+            "project_name": "fintech_dbt",
+            "elapsed": 0.6531427000008989,
+            "parsers": [
+                {
+                    "parser": "model",
+                    "elapsed": 0.30476220000127796,
+                    "parsed_path_count": 3
+                },
+                {
+                    "parser": "seed",
+                    "elapsed": 0.2103720000013709,
+                    "parsed_path_count": 1
+                },
+                {
+                    "parser": "test",
+                    "elapsed": 0.12649660000170115,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 5
+        },
+        {
+            "project_name": "dbt_duckdb",
+            "elapsed": 0.008425700012594461,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0.00883120000071358,
+            "parsers": [
+                {
+                    "parser": "doc",
+                    "elapsed": 0.00046329999167937785,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 1
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+name: fintech_dbt
+version: '1.0'
+config-version: 2
+
+profile: fintech_dbt_profile
+
+# Default materialization for models
+models:
+  fintech_dbt:
+    staging:
+      +materialized: table
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table
+
+# Seeds configuration
+seeds:
+  fintech_dbt:
+    +schema: main_fintech_ltv  # matches source schema

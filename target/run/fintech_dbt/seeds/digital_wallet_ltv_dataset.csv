@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "fintech_ltv"."main_main_fintech_ltv"."digital_wallet_ltv_dataset" ("Customer_ID" text,"Age" integer,"Location" text,"Income_Level" text,"Total_Transactions" integer,"Avg_Transaction_Value" float8,"Max_Transaction_Value" float8,"Min_Transaction_Value" float8,"Total_Spent" float8,"Active_Days" integer,"Last_Transaction_Days_Ago" integer,"Loyalty_Points_Earned" integer,"Referral_Count" integer,"Cashback_Received" float8,"App_Usage_Frequency" text,"Preferred_Payment_Method" text,"Support_Tickets_Raised" integer,"Issue_Resolution_Time" float8,"Customer_Satisfaction_Score" integer,"LTV" float8)
+  ;
+    -- dbt seed --
+    
+          COPY "fintech_ltv"."main_main_fintech_ltv"."digital_wallet_ltv_dataset" FROM 'C:\kev\fintechLTV data\fintech_dbt\seeds\digital_wallet_ltv_dataset.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
